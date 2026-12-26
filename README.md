@@ -60,7 +60,9 @@ I believe in being an all-rounder in technology — someone who can explore diff
 <div align="center">
 <img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/Borealis.png" width="49%" alt="Our rover Borealis"/>
 <img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/backstation.png" width="49%" alt="Deakin Competitive Robotics Back station Team"/> 
+  <p><i>Borealis – Deakin's rover developed for the Australian Rover Challenge 2026 and the Back station team at work</i></p>
 <img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/rover-award.jpg" width="100%" alt="Deakin Competitive Robotics receiving the Best Team Culture Award"/>
+  <p><i>Deakin Competitive Robotics receiving the Best Team Culture Award at ARC 2026.</i></p>
 </div>
 
 **📊 Data Analytics Projects**
