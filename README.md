@@ -68,7 +68,7 @@ I believe in being an all-rounder in technology — someone who can explore diff
 **📊 Data Analytics Projects**
 - Worked on practical analytics projects involving SQL, Excel and Tableau.
 - Explored data analysis, reporting, data visualisation and extracting meaningful insights.
-- **[View My Data Analytics Portfolio] (https://drive.google.com/file/d/1oiuPDH4xY2IasTAn13nzo6RTPEyh4Ll1/view?usp=sharing)**
+- **[To View My Data Analytics Portfolio ->] (https://drive.google.com/file/d/1oiuPDH4xY2IasTAn13nzo6RTPEyh4Ll1/view?usp=sharing)**
 
 ### 📚 Continuous Learning
 
