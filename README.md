@@ -58,7 +58,7 @@ I believe in being an all-rounder in technology — someone who can explore diff
 - Represented Deakin University at the Australian Rover Challenge in Adelaide.
 - 🏆 Team recipient of the Best Team Culture Award.
 <div align="center">
-<img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/Borealis.png" width="460" alt="Our rover Borealis"/>
+<img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/Borealis.png" width="51%" alt="Our rover Borealis"/>
 <img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/backstation.png" width="51%" alt="Deakin Competitive Robotics Back station Team"/> 
 <img src="https://github.com/Ayaanullakhan/Ayaanullakhan/blob/main/assets/rover-award.jpg" width="97%" alt="Deakin Competitive Robotics receiving the Best Team Culture Award"/>
 </div>
